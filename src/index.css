@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 168 76% 97%;
+    --foreground: 100 14% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 100 14% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 100 14% 17%;
+    --primary: 168 76% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 80 12% 91%;
+    --secondary-foreground: 100 14% 17%;
+    --muted: 80 12% 91%;
+    --muted-foreground: 90 9% 54%;
+    --accent: 168 76% 97%;
+    --accent-foreground: 168 80% 24%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 80 12% 91%;
+    --input: 80 12% 91%;
+    --ring: 168 76% 40%;
+    --radius: 0.625rem;
+    --sidebar-background: 100 14% 17%;
+    --sidebar-foreground: 80 12% 91%;
+    --sidebar-primary: 168 76% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 80 12% 91%;
+    --sidebar-accent-foreground: 100 14% 17%;
+    --sidebar-border: 80 12% 91%;
+    --sidebar-ring: 168 76% 40%;
+
+    /* Pet Clinic Custom Tokens */
+    --teal-50: #F0FDFA;
+    --teal-100: #CCFBF1;
+    --teal-500: #14B8A6;
+    --teal-600: #0D9488;
+    --teal-700: #0F766E;
+    --sage-50: #F6F7F4;
+    --sage-100: #E8EBE3;
+    --sage-200: #D1D7C9;
+    --sage-500: #8B9A7E;
+    --sage-700: #4A5543;
+    --sage-900: #2D3328;
+    --red-50: #FEF2F2;
+    --red-400: #F87171;
+    --red-500: #EF4444;
+    --blue-50: #EFF6FF;
+    --blue-400: #60A5FA;
+    --blue-500: #3B82F6;
+    --amber-50: #FFFBEB;
+    --amber-400: #FBBF24;
+    --amber-500: #F59E0B;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[var(--teal-50)] text-[var(--sage-900)];
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-mono-clinic {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
